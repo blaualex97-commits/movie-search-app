@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App | Alexandru Filip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Movie Search App</h1>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search movies (e.g. Batman, Interstellar...)">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="moviesContainer" class="movies-grid"></div>
+
+        <h2>Favorite Movies</h2>
+        <div id="favoritesContainer" class="movies-grid"></div>
+    </div>
+
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close-btn">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Built by Alexandru Filip • Movie data from OMDb & TMDB</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
